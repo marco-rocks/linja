@@ -1,3 +1,17 @@
+import os
+
+from dotenv import load_dotenv
+
+load_dotenv()
+
+OLLAMA_HOST = "https://ollama.com"
+
+OLLAMA_API_KEY = os.getenv("OLLAMA_API_KEY")
+
+OLLAMA_MODEL = "gemma4:31b"
+
+
+
 """
 General configurations from the scraper
 
